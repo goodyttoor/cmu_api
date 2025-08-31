@@ -1,0 +1,21 @@
+# OAuth PHP authorization_code with client secret example application
+
+1. crate .env file with following content
+
+    ```text
+    EXT_PORT=8080
+    AUTH_URL=https://login.microsoftonline.com/cf81f1df-de59-4c29-91da-a2dfd04aa751/oauth2/v2.0/authorize
+    TOKEN_URL=https://login.microsoftonline.com/cf81f1df-de59-4c29-91da-a2dfd04aa751/oauth2/v2.0/token
+    CALLBACK_URL=http://localhost:8080/callback.php
+    CLIENT_ID=<application id จากหน้า overview>
+    CLIENT_SECRET=<secret ที่ copy ไว้>
+    SCOPE=api://cmu/Mis.Account.Read.Me.Basicinfo offline_access openid
+    BASICINFO_URL=https://api.cmu.ac.th/mis/cmuaccount/prod/v3/me/basicinfo
+    LOGOUT_URL=https://login.microsoftonline.com/cf81f1df-de59-4c29-91da-a2dfd04aa751/oauth2/v2.0/logout?post_logout_redirect_uri=http://localhost:8080
+    ```
+
+2. run application
+
+    ```bash
+    docker compose up -d
+    ```

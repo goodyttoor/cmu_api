@@ -1,0 +1,15 @@
+# EMP06
+
+| Group               | V2                                   | V3                                                                                        |
+|------------------------|---------------------------------------------|------------------------------------------------------------------------------------------------|
+| EMP06-4-02 [CLIENT_CREDENTIALS] ข้อมูลบุคลากรไม่มีเลขบัตรประชาชน จากการค้นหาชื่อหรือนามสกุล  | mishr.{_orgid}.basicinfo [link](https://apidoc.mis.cmu.ac.th/View/View?id=3396096a-801a-44e6-b4f6-680cb8e413cb) | Mis.Hr.Read.{organizationId}.Basicinfo |
+| EMP06-4-03 [CLIENT_CREDENTIALS] ข้อมูล รายชื่อผู้บังคับบัญชา ตามอีเมล์บุคลากร | mishr.all.subordinate [link](https://apidoc.mis.cmu.ac.th/View/View?id=e75d9f2f-aef8-483b-b910-f79b0ae169c1) | Mis.Hr.Read.{organizationId}.Subordinate |
+| EMP06-4-04 [CLIENT_CREDENTIALS] ข้อมูลรายชื่อพนักงานภายใต้บังคับบัญชา ตามอีเมล์ผู้บังคับบัญชา สำหรับ CMU Lifelong Education | mishr.all.subordinate [link](https://apidoc.mis.cmu.ac.th/View/View?id=f7ca2818-7fee-4030-ae3a-7295e12e9fe7) | Mis.Hr.Read.{organizationId}.Subordinate |
+| EMP06-4-05 [CLIENT_CREDENTIALS] สถานะการทำงานของบุคลากร ตามเลขบัตรประชาชน/พาสปอร์ต | mishr.{_orgid}.workstatus [link](https://apidoc.mis.cmu.ac.th/View/View?id=a4b8afd5-6fb3-4858-8d6b-9ba122716170) | Mis.Hr.Read.{organizationId}.Workstatus |
+| EMP06-4-06 [CLIENT_CREDENTIALS] ข้อมูลผู้มีสิทธิ์ลงคะแนนตามหน่วยงาน สำหรับระบบสรรหาคณบดี (กองบริหารงานบุคคล)  | mishr.{_orgid}.employee.voter [link](https://apidoc.mis.cmu.ac.th/View/View?id=166b1a5b-0e34-4ad5-b869-5e998e50a94a) | Mis.Hr.Read.{organizationId}.Voter |
+| EMP06-4-07 [CLIENT_CREDENTIALS] ตรวจสอบการเป็นบุคลากรมหาวิทยาลัยเชียงใหม่ ตามเลขบัตรประชาชน/พาสปอร์ต | mishr.{_orgid}.iscmuemployee [link](https://apidoc.mis.cmu.ac.th/View/View?id=7f88eab4-2a81-4399-bd95-026eb93123c5) | Mis.Hr.Read.{organizationId}.Iscmuemployee |
+| EMP06-4-08 [CLIENT_CREDENTIALS] รายชื่อของบุคลากรทั้งหมดที่เคยทำงาน และบุคลากรปัจจุบัน  | mishr.{_orgid}.employee.member [link](https://apidoc.mis.cmu.ac.th/View/View?id=bae1c363-f738-4ba0-88e5-4330f2b5f46d) | Mis.Hr.Read.{organizationId}.Employee.Member |
+| EMP06-4-09 [CLIENT_CREDENTIALS] ประวัติการทำงานของบุคลากรในส่วนงาน ที่เคยทำงาน และบุคลากรปัจจุบัน  | mishr.{_orgid}.workhistory [link](https://apidoc.mis.cmu.ac.th/View/View?id=36006fab-a721-4123-ad8d-57a799cd3cc2) | Mis.Hr.Read.{organizationId}.Workhistory |
+| EMP06-4-10 [CLIENT_CREDENTIALS] ประวัติการศึกษาของบุคลากรในส่วนงาน ที่เคยทำงาน และบุคลากรปัจจุบัน | mishr.{_orgid}.education [link](https://apidoc.mis.cmu.ac.th/View/View?id=bee7ff04-92f4-4591-9319-878f30fad789) | Mis.Hr.Read.{organizationId}.Education |
+| EMP06-4-11 [CLIENT_CREDENTIALS] ข้อมูลพื้นฐานของอาจารย์ ตามหน่วยงาน | mishr.{_orgid}.teacher.basicinfo [link](https://apidoc.mis.cmu.ac.th/View/View?id=c0b6da40-b092-473e-a5e5-12162fa85bc2) | Mis.Hr.Read.{organizationId}.Teacher.Basicinfo |
+| EMP06-4-12 [CLIENT_CREDENTIALS] ข้อมูลสมาชิก กช.มช. ที่ลาออกจากการเป็นสมาชิก | mishr.all.providentfund | Mis.Hr.Read.{organizationId}.ProvidentFund |

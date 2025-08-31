@@ -1,0 +1,16 @@
+services:
+  php-oauth:
+    image: php:8.3-apache
+    ports:
+      - ${EXT_PORT}:80
+    volumes:
+      - ./src:/var/www/html
+    environment:
+      - AUTH_URL=${AUTH_URL}
+      - TOKEN_URL=${TOKEN_URL}
+      - CALLBACK_URL=${CALLBACK_URL}
+      - CLIENT_ID=${CLIENT_ID}
+      - CLIENT_SECRET=${CLIENT_SECRET}
+      - SCOPE=${SCOPE}
+      - BASICINFO_URL=${BASICINFO_URL}
+      - LOGOUT_URL=${LOGOUT_URL}

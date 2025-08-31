@@ -1,0 +1,8 @@
+services:
+  oauth-vue-auth-code-pkce:
+    build: .
+    image: oauth-vue-auth-code-pkce
+    container_name: oauth-vue-auth-code-pkce
+    ports:
+      - ${EXT_PORT}:8080
+    restart: always
